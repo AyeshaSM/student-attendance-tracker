@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance Tracker",
+  "description": "A beginner-friendly Student Attendance Tracker web application with dashboard metrics, student CRUD management, daily attendance marking, and attendance reports stored in LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
